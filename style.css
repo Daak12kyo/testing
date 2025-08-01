@@ -1,14 +1,28 @@
 /* STYLE SECTIONING TAGS */
 body {
- background-color: lightcyan; 
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+  color: black;
+ background-color: white; 
 }
 
 /* STYLE TEXT */
 
 h1 {
-  color: navy;
+  background-color: red;
+  color: white;
+  text-align: center;
 }
 
-/* STYLE IMAGES */
+main {
+  text-align: center;
+/* 
+/*STYLE IMAGES */
+img {
+ border-radius: 50%; 
+  max-height: 250px; 
 
+  img }
+  border-radius: 50%;
+  max-height: 250px;
 /* STYLE NAV BAR */

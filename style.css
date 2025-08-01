@@ -16,13 +16,23 @@ h1 {
 
 main {
   text-align: center;
-/* 
-/*STYLE IMAGES */
-img {
- border-radius: 50%; 
-  max-height: 250px; 
+}
 
-  img }
-  border-radius: 50%;
+/* STYLE IMAGES */
+img {
+  border-radius: 50%; 
+  max-height: 250px; 
+}
+
+/* Different image shapes for different pages */
+.home-image {
+  border-radius: 15px; /* Rounded rectangle */
   max-height: 250px;
+}
+
+.portfolio-image {
+  border-radius: 50%; /* Circle */
+  max-height: 250px;
+}
+
 /* STYLE NAV BAR */

@@ -27,11 +27,11 @@ img {
 /* Different image shapes for different pages */
 .home-image {
   border-radius: 15px; /* Rounded rectangle */
-  max-height: 250px;
+  max-height: 400px; /* Made bigger */
 }
 
 .portfolio-image {
-  border-radius: 50%; /* Circle */
+  border-radius: 50% / 30%; /* Oval shape */
   max-height: 250px;
 }
 

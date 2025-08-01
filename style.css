@@ -27,7 +27,7 @@ img {
 /* Different image shapes for different pages */
 .home-image {
   border-radius: 15px; /* Rounded rectangle */
-  max-height: 400px; /* Made bigger */
+  max-height: 600px; /* Made really big */
 }
 
 .portfolio-image {
